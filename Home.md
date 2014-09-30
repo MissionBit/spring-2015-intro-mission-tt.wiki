@@ -28,3 +28,16 @@ out how to make just about anything you want. Even if you don't decide to study 
 ## If you get stuck
 
 If at any point you get stuck, confused, or just want to know how to do something, ask a classmate for help. If that doesn't work, ask one of the mentors and we'll try and get you back on track. Programmers spend a lot of time helping their peers, so this is no different than how it works in the real world. Be respectful of your classmates: there are no stupid questions here.
+
+# Logistics
+
+Location: Room 306 at Mission High School  ([3750 18th St, San Francisco, CA 94114](https://goo.gl/maps/ywecS))
+
+Directions to Room:
+
+* Enter Mission High School from the main entrance on 18th street (if security asks, tell them you are in the Mission Bit after school class in room 306).
+* As you enter, the building walk straight ahead to the back staircase. 
+* Go up the staircase to the 3rd floor.
+* When you arrive at the third floor walk straight ahead down the hallway. 
+* When you arrive at the end of the hall take a right and room 306 will be about rooms down on your left hand side.
+* Enter room 306
