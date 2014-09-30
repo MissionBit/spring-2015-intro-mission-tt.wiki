@@ -29,6 +29,10 @@ out how to make just about anything you want. Even if you don't decide to study 
 
 If at any point you get stuck, confused, or just want to know how to do something, ask a classmate for help. If that doesn't work, ask one of the mentors and we'll try and get you back on track. Programmers spend a lot of time helping their peers, so this is no different than how it works in the real world. Be respectful of your classmates: there are no stupid questions here.
 
+# Intro Survey
+
+* http://bit.ly/mbit-fall-2014-mhs-intro
+
 # Location
 
 Location:
