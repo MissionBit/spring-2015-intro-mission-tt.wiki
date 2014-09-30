@@ -29,9 +29,15 @@ out how to make just about anything you want. Even if you don't decide to study 
 
 If at any point you get stuck, confused, or just want to know how to do something, ask a classmate for help. If that doesn't work, ask one of the mentors and we'll try and get you back on track. Programmers spend a lot of time helping their peers, so this is no different than how it works in the real world. Be respectful of your classmates: there are no stupid questions here.
 
-# Logistics
+# Location
 
-Location: Room 306 at Mission High School  ([3750 18th St, San Francisco, CA 94114](https://goo.gl/maps/ywecS))
+Location:
+
+* Room 306 at Mission High School  ([3750 18th St, San Francisco, CA 94114](https://goo.gl/maps/ywecS))
+
+Time:
+
+* 4pm-6pm on Tuesday and Thursday
 
 Directions to Room:
 
