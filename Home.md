@@ -37,8 +37,8 @@ If at any point you get stuck, confused, or just want to know how to do somethin
 
 <dl>
 <dt>name</dt><dd>Bob Ippolito</dd>
-<dt>email</dt><dd>bob@missionbit.com</dd>
-<dt>cell</dt><dd>415-680-3741</dd>
+<dt>email</dt><dd><a href="mailto:bob@missionbit.com">bob@missionbit.com</a></dd>
+<dt>cell</dt><dd><a href="tel:+14156803741">415-680-3741</a></dd>
 </dl>
 
 # Location
