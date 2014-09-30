@@ -33,6 +33,12 @@ If at any point you get stuck, confused, or just want to know how to do somethin
 
 * http://bit.ly/mbit-fall-2014-mhs-intro
 
+# Instructor
+
+Bob Ippolito<br>
+email: bob@missionbit.com<br>
+cell: 415-680-3741
+
 # Location
 
 Location:
