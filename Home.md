@@ -35,9 +35,11 @@ If at any point you get stuck, confused, or just want to know how to do somethin
 
 # Instructor
 
-Bob Ippolito<br>
-email: bob@missionbit.com<br>
-cell: 415-680-3741
+<dl>
+<dt>name</dt><dd>Bob Ippolito</dd>
+<dt>email</dt><dd>bob@missionbit.com</dd>
+<dt>cell</dt><dd>415-680-3741</dd>
+</dl>
 
 # Location
 
