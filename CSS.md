@@ -47,4 +47,4 @@ http://bit.ly/mbit-intro-logo
 # CSS Resources
 
 * https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/What_is_CSS
-* 
+* [CSS Cheatsheet](https://mozteach.makes.org/thimble/css-cheatsheet)
