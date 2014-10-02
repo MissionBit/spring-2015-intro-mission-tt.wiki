@@ -8,6 +8,16 @@
   aspect of that element and its children, such as `font-family` or
   `color`.
 
+# CSS with Dogs
+
+http://bit.ly/mbit-css-dogs
+
+Bob will show how to build a page with CSS and explain how the CSS rules work.
+
+# CSS selector game
+
+http://flukeout.github.io/
+
 # Project Avatar
 
 http://bit.ly/mbit-intro-avatar
@@ -35,4 +45,6 @@ http://bit.ly/mbit-intro-logo
    http://google.com/fonts/
 
 # CSS Resources
-https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/What_is_CSS
+
+* https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started/What_is_CSS
+* 
