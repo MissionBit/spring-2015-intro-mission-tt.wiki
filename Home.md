@@ -18,11 +18,14 @@ out how to make just about anything you want. Even if you don't decide to study 
 ### Week 2
 
 * [[HTML]]
-* [[CSS]]
 
 ### Week 3
 
 * [[Choose-Your-Own-Adventure]]
+* [[CSS]]
+
+### Week 4
+
 * [[Project-Brainstorming]]
 
 ## If you get stuck
