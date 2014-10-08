@@ -129,7 +129,7 @@ function randomMargin() {
 setInterval(function () {
     $('.logo').css({
         'margin-left': randomMargin(),
-        'margin-right': randomMargin()
+        'margin-top': randomMargin()
     });
 }, 200);
 ```
