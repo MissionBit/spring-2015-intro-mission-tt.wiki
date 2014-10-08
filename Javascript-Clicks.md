@@ -79,7 +79,7 @@ Here's some other things you can do:
 
 ```css
 .rotated {
-    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
 }
 ```
 
@@ -103,7 +103,7 @@ Change the CSS rule for `rotated` to:
 
 ```javascript
 .rotated {
-    -webkit-transform: rotateY(180deg);
+    transform: rotateY(180deg);
 }
 ```
 
