@@ -198,7 +198,7 @@ Then in both directions
 var vx = Math.random() * 10 - 5;
 var vy = Math.random() * 10 - 5;
 var x = $(window).width() / 2;
-var x = $(window).height() / 2;
+var y = $(window).height() / 2;
 
 setInterval(function () {
   $('.logo').css({
