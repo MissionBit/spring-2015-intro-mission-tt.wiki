@@ -28,6 +28,8 @@ out how to make just about anything you want. Even if you don't decide to study 
 
 * [[Javascript Clicks]]
 * [[Animations]]
+* [Codecademy Javascript Courses 1-4](http://www.codecademy.com/en/tracks/javascript)
+* [Codecademy jQuery Courses 1-2](http://www.codecademy.com/en/tracks/jquery)
 
 ## References
 
