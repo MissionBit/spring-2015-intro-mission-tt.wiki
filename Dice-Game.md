@@ -7,7 +7,3 @@ I've built the user interface and some of the logic, but it's not finished. You'
 The game template is here: http://bit.ly/mbit-intro-dice-game
 
 Download the zip file, double-click the zip to unzip it, rename the folder and move it into your USERNAME.github.io folder.
-
-# Other Games
-
-I've brought some dice and cards with me for us to play with. Let's find some more games we can implement with Javascript, HTML and jQuery and work on one together. We should try and write down all of the game's rules and steps to play the game as specifically as possible before writing any code.
