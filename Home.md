@@ -35,7 +35,7 @@ out how to make just about anything you want. Even if you don't decide to study 
 
 * [[Dice Game]]
 * [[Game Logic]]
-* [https://www.khanacademy.org/computing/cs](Khan Academy CS) - start with the intro track
+* [Khan Academy CS](https://www.khanacademy.org/computing/cs) - start with the intro track
 
 ## References
 
