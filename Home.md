@@ -31,6 +31,10 @@ out how to make just about anything you want. Even if you don't decide to study 
 * [Codecademy Javascript Courses 1-4](http://www.codecademy.com/en/tracks/javascript)
 * [Codecademy jQuery Courses 1-2](http://www.codecademy.com/en/tracks/jquery)
 
+### Week 5
+
+* [[Dice Game]]
+
 ## References
 
 * [HTML Cheatsheet](https://mozteach.makes.org/thimble/html-cheatsheet)
