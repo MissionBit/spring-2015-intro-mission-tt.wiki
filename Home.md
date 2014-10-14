@@ -34,6 +34,7 @@ out how to make just about anything you want. Even if you don't decide to study 
 ### Week 5
 
 * [[Dice Game]]
+* [[Game Logic]]
 
 ## References
 
