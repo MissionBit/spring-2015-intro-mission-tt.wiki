@@ -6,4 +6,4 @@ I've built the user interface and some of the logic, but it's not finished. You'
 
 The game template is here: http://bit.ly/mbit-intro-dice-game
 
-Download the zip file, double-click the zip to unzip it, rename the folder and move it into your USERNAME.github.io folder.
+Download the Gist file, double-click the downloaded zip file to unzip it, rename the folder and move it into your USERNAME.github.io folder.
