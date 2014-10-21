@@ -46,6 +46,7 @@ out how to make just about anything you want. Even if you don't decide to study 
 
 * [HTML Cheatsheet](https://mozteach.makes.org/thimble/html-cheatsheet)
 * [CSS Cheatsheet](https://mozteach.makes.org/thimble/css-cheatsheet)
+* [Eloquent JavaScript](http://eloquentjavascript.net/)
 
 ## If you get stuck
 
