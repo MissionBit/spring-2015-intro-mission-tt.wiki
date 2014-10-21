@@ -40,7 +40,6 @@ out how to make just about anything you want. Even if you don't decide to study 
 ### Week 6
 
 * Twilio API
-* [More JavaScript Practice](http://programmingfeelthepower.com/)
 * [Khan Academy CS](https://www.khanacademy.org/computing/cs) - start with the intro track
 
 ## References
