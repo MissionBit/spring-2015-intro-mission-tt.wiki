@@ -46,6 +46,7 @@ out how to make just about anything you want. Even if you don't decide to study 
 * [HTML Cheatsheet](https://mozteach.makes.org/thimble/html-cheatsheet)
 * [CSS Cheatsheet](https://mozteach.makes.org/thimble/css-cheatsheet)
 * [Eloquent JavaScript](http://eloquentjavascript.net/)
+* Phaser: [website](http://phaser.io/), [documentation](http://docs.phaser.io/), [examples](http://examples.phaser.io/), [forum](http://html5gamedevs.com/forum/14-phaser/)
 
 ## If you get stuck
 
