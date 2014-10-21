@@ -39,7 +39,7 @@ out how to make just about anything you want. Even if you don't decide to study 
 
 ### Week 6
 
-* [Khan Academy CS](https://www.khanacademy.org/computing/cs) - start with the intro track
+* [Khan Academy CS](https://www.khanacademy.org/computing/cs) - Intro to JS and Advanced JS: Games & Visualizations tracks
 
 ## References
 
