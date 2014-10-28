@@ -41,6 +41,10 @@ out how to make just about anything you want. Even if you don't decide to study 
 
 * [Khan Academy CS](https://www.khanacademy.org/computing/cs) - Intro to JS and Advanced JS: Games & Visualizations tracks
 
+### Week 7
+
+* [Phaser] - We'll walk through a basic project with the Phaser game development library
+
 ## References
 
 * [HTML Cheatsheet](https://mozteach.makes.org/thimble/html-cheatsheet)
