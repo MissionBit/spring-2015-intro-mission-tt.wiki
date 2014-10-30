@@ -7,7 +7,7 @@ Everything from this point on we'll be doing in the `game.js` file.
 To make sure all of the files are in the right place, change the `preload` method to use `'images/bird_1.png'` instead of `logo.png`. The line of code should look like this:
 
 ```javascript
-        game.load.image('logo', 'images/bird_1.png');
+game.load.image('logo', 'images/bird_1.png');
 ```
 
 Instead of the Mission Bit logo, you should now see a bird rotating around in the center of the screen.
