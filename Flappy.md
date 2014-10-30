@@ -120,3 +120,7 @@ Then, in the `update` method, we need to check for collisions
         }
 ```
 
+# Pipes
+
+First we need to load the images for the pipes in our `create` method. The images are named `images/pipe_top.png` and `images/pipe_bottom.png`. A good name for the assets would be `pipe_top` and `pipe_bottom` respectively.
+
