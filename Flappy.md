@@ -71,3 +71,28 @@ Then, in the `update` method, we check for the key press and change the bird's v
 You might want to go ahead and remove the `this.sprite.angle += 1;` code, we don't need the bird to spin automatically!
 
 Now if you click on the page to give it focus and hit the spacebar, the bird should fly up a bit. You might notice that it doesn't feel like Flappy Bird just yet. You'll have to tweak the numbers to get it to feel right. Try changing the gravity and that velocity until you get something that feels about right.
+
+# Floor
+
+To add a floor, we'll use something called a TileSprite. A TileSprite takes an image and repeats it over and over, and we can pan and zoom around too.
+
+First we need to load the floor image in our `preload` method:
+
+```javascript
+        game.load.image('floor', 'images/floor.png');
+```
+
+Next we need to create the floor in our `create` method. We'll zoom out to 50% so that it looks to be about the right size for our game:
+
+```javascript
+        this.floor = game.add.tileSprite(0, game.world.height - 40, game.world.width, game.world.height, 'floor');
+        this.floor.tileScale.set(0.5);
+```
+
+To give the illusion of movement we can pan the floor in our `update` method.
+
+```javascript
+        this.floor.tilePosition.x -= 200;
+```
+
+Maybe that's a bit too fast! Try coming up with a speed that makes more sense :)
