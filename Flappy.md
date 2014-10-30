@@ -96,3 +96,27 @@ To give the illusion of movement we can pan the floor in our `update` method.
 ```
 
 Maybe that's a bit too fast! Try coming up with a speed that makes more sense :)
+
+# Obstacles
+
+You may have noticed that the bird falls right through the floor, that's not good. What's up with that? Well, we need to add physics to the floor, and ask Phaser to check for collisions between the bird and other objects. We know that we're going to want to add pipes later, so add a group for obstacles rather than checking for collision directly with the floor.
+
+We'll need to set it up in the `create` method:
+
+```javascript
+        this.obstacles = game.add.group();
+        this.obstacles.add(this.floor);
+        game.physics.enable(this.floor);
+        this.floor.body.immovable = true;
+        this.floor.body.allowGravity = false;
+```
+
+Then, in the `update` method, we need to check for collisions
+
+```javascript
+        if (game.physics.arcade.collide(this.sprite, this.obstacles)) {
+            console.log('Game over man, game over!');
+            game.paused = true;
+        }
+```
+
