@@ -48,3 +48,26 @@ To prevent it from falling off the screen for now, you can add this code:
         // Stop the bird from falling off the screen, for now
         this.sprite.body.collideWorldBounds = true;
 ```
+
+# Controls
+
+Games aren't very fun if they're not interactive, so let's add keyboard controls. We need to tell it to capture the spacebar key, and then we want to change the bird's velocity when it's pressed.
+
+We set up the capture of the spacebar in the `create` method like this:
+
+```javascript
+        // keep space from scrolling the page
+        game.input.keyboard.addKeyCapture([Phaser.Keyboard.SPACEBAR]);
+```
+
+Then, in the `update` method, we check for the key press and change the bird's velocity:
+
+```javascript
+        if (game.input.keyboard.justPressed(Phaser.Keyboard.SPACEBAR)) {
+            this.sprite.body.velocity.y = -100;
+        }
+```
+
+You might want to go ahead and remove the `this.sprite.angle += 1;` code, we don't need the bird to spin automatically!
+
+Now if you click on the page to give it focus and hit the spacebar, the bird should fly up a bit. You might notice that it doesn't feel like Flappy Bird just yet. You'll have to tweak the numbers to get it to feel right. Try changing the gravity and that velocity until you get something that feels about right.
