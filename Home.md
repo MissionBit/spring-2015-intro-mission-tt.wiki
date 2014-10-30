@@ -44,6 +44,7 @@ out how to make just about anything you want. Even if you don't decide to study 
 ### Week 7
 
 * [[Phaser]] - We'll walk through a basic project with the Phaser game development library
+* [[Flappy]] - Start building our own Flappy Bird style game
 
 ## References
 
