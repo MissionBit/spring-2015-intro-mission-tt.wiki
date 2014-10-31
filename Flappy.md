@@ -120,7 +120,42 @@ Then, in the `update` method, we need to check for collisions
         }
 ```
 
-# Pipes
+# Pipes (Part 1)
 
 First we need to load the images for the pipes in our `create` method. The images are named `images/pipe_top.png` and `images/pipe_bottom.png`. A good name for the assets would be `pipe_top` and `pipe_bottom` respectively.
 
+We'll start with just one pair of pipes and work up from there. Because we'll be making more than one set of pipes we want to make a function for creating pipes so we don't have to repeat ourselves so much. You can put this function after the `var game;` line.
+
+```javascript
+function makePipePair(group, offsetX) {
+    var top = group.create(0, 0, 'pipe_top');
+    var bottom = group.create(0, 0, 'pipe_bottom');
+    top.anchor.set(0, 1);
+    var spacing = 100;
+    function addPhysics(pipe) {
+        game.physics.enable(pipe);
+        pipe.body.immovable = true;
+        pipe.body.allowGravity = false;
+        pipe.body.velocity.x = -200;
+    }
+    function positionPipes(top, bottom) {
+        var center = 250;
+        var left = game.world.width;
+        top.x = left;
+        bottom.x = left;
+        top.y = center - spacing;
+        bottom.y = center + spacing;
+    }
+    addPhysics(top);
+    addPhysics(bottom);
+    positionPipes(top, bottom);
+    top.x += offsetX;
+    bottom.x += offsetX;
+}
+```
+
+Then, at the end of the `create` method you'll need to call `makePipePair` to create the first set of pipes:
+
+```
+        makePipePair(this.obstacles, 0);
+```
