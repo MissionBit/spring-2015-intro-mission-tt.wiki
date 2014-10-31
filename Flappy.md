@@ -120,7 +120,7 @@ Then, in the `update` method, we need to check for collisions
         }
 ```
 
-# Pipes (Part 1)
+# Pipes
 
 First we need to load the images for the pipes in our `create` method. The images are named `images/pipe_top.png` and `images/pipe_bottom.png`. A good name for the assets would be `pipe_top` and `pipe_bottom` respectively.
 
@@ -156,6 +156,32 @@ function makePipePair(group, offsetX) {
 
 Then, at the end of the `create` method you'll need to call `makePipePair` to create the first set of pipes:
 
-```
+```javascript
         makePipePair(this.obstacles, 0);
+```
+
+# More Pipes
+
+We can add a lot of pipes by calling that function more than once. Try adding more lines of `makePipePair` with a larger number each time.
+
+```javascript
+        makePipePair(this.obstacles, 0);
+        makePipePair(this.obstacles, 400);
+        makePipePair(this.obstacles, 800);
+```
+
+You can make that even shorter by using a `for` loop. It will look like this:
+
+```javascript
+        var pipeSpacing = 400;
+        var numPipes = 10;
+        for (var i = 0; i < numPipes; i += 1) {
+            makePipePair(this.obstacles, i * pipeSpacing);
+        }
+```
+
+To make it more interesting, we can change the center of each pipe to be a random number. Change the `var center = 250` line to something like this (you may want to play with those numbers):
+
+```javascript
+        var center = game.rnd.integerInRange(50, game.world.height - 50);
 ```
