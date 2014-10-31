@@ -202,7 +202,7 @@ We also need to change how we call it from the `create` method. It will look som
             makePipePair(this.obstacles, i * pipeSpacing, pipeSpacing * numPipes - game.world.width);
 ```
 
-Finally we need to update the position when it moves off the screen:
+Finally we need to update the position when it moves off the screen, this should go at the end of the `makePipePair` function.
 
 ```javscript
     top.checkWorldBounds = true;
