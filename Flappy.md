@@ -185,3 +185,32 @@ To make it more interesting, we can change the center of each pipe to be a rando
 ```javascript
         var center = game.rnd.integerInRange(50, game.world.height - 50);
 ```
+
+# Infinite Pipes
+
+To make sure our game doesn't end, we need to make the pipes keep coming. The easiest way to do that is just to move them when they move off the left of the screen.
+
+First we need to change the `makePipePair` function to take a third argument, we'll call that `newOffsetX` because that's how much we'll move it from the right side of the screen. The first line of that function should now look like this:
+
+```javascript
+function makePipePair(group, offsetX, newOffsetX) {
+```
+
+We also need to change how we call it from the `create` method. It will look something like this:
+
+```javascript
+            makePipePair(this.obstacles, i * pipeSpacing, pipeSpacing * numPipes - game.world.width);
+```
+
+Finally we need to update the position when it moves off the screen:
+
+```javscript
+    top.checkWorldBounds = true;
+    top.events.onOutOfBounds.add(function () {
+        if (top.x < 0) {
+            positionPipes(top, bottom);
+            top.x += newOffsetX;
+            bottom.x += newOffsetX;
+        }
+    });
+```
