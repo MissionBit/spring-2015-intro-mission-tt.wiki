@@ -214,3 +214,25 @@ Finally we need to update the position when it moves off the screen, this should
         }
     });
 ```
+
+# Polish
+
+We have a game that works and might even be fun, but there's plenty more we can do to make it better. 
+
+Consider making the game your own:
+
+* Use your own graphics and/or animations ([PIXLR](https://pixlr.com/) is a good free drawing tool)
+* Add a start screen (this would be an additional state in the game)
+* Restart the game rather than pausing it on death
+* Keep score
+* Add music and/or sound effects
+* Rotate the bird based on its velocity
+* Add clouds in the background that scroll like the ground
+* Move the pipes behind the background (or, move the ground in front of the pipes)
+
+Some places to look for ideas on how to implement this:
+
+* http://examples.phaser.io/
+* http://docs.phaser.io/
+
+Try searching for an answer first, and if you're having a hard time then ask a classmate or one of us. You should get used to collaborating because the next thing we do will be a group project!
