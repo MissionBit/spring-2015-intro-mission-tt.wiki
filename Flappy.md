@@ -122,7 +122,7 @@ Then, in the `update` method, we need to check for collisions
 
 # Pipes
 
-First we need to load the images for the pipes in our `create` method. The images are named `images/pipe_top.png` and `images/pipe_bottom.png`. A good name for the assets would be `pipe_top` and `pipe_bottom` respectively.
+First we need to load the images for the pipes in our `preload` method. The images are named `images/pipe_top.png` and `images/pipe_bottom.png`. A good name for the assets would be `pipe_top` and `pipe_bottom` respectively.
 
 We'll start with just one pair of pipes and work up from there. Because we'll be making more than one set of pipes we want to make a function for creating pipes so we don't have to repeat ourselves so much. You can put this function after the `var game;` line.
 
