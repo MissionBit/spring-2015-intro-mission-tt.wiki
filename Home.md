@@ -49,6 +49,14 @@ out how to make just about anything you want. Even if you don't decide to study 
 ### Week 8
 
 * [[Flappy]] - Finish building our own Flappy Bird style game
+* [Game Design](http://www.missionbit.com/intro-curriculum/subjects/game-design/)
+
+## FIELD TRIPS!
+
+*Important* - fill out this survey http://bit.ly/mbit-trips-fall14
+
+* Tuesday Nov 11th 4:30pm-6pm - Pinterest
+* Tuesday Nov 18th 4:30pm-6pm - Pocket Gems
 
 ## References
 
