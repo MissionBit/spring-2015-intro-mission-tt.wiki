@@ -55,8 +55,8 @@ out how to make just about anything you want. Even if you don't decide to study 
 
 *Important* - fill out this survey http://bit.ly/mbit-trips-fall14
 
-* Tuesday Nov 11th 4:30pm-6pm - Pinterest
-* Tuesday Nov 18th 4:30pm-6pm - Pocket Gems
+* Tuesday Nov 11th 4:30pm-6pm - Pinterest - [572 7th St at Brannan St](https://goo.gl/maps/Kvt70)
+* Tuesday Nov 18th 4:30pm-6pm - Pocket Gems - [220 Montgomery Street, Suite 750 at Bush St](https://goo.gl/maps/6Nwy0)
 
 ## References
 
