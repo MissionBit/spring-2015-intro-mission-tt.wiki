@@ -51,6 +51,16 @@ out how to make just about anything you want. Even if you don't decide to study 
 * [[Flappy]] - Finish building our own Flappy Bird style game
 * [Game Design](http://www.missionbit.com/intro-curriculum/subjects/game-design/)
 
+### Week 9
+
+* Pinterest office visit
+* [Game Design](http://www.missionbit.com/intro-curriculum/subjects/game-design/) and planning
+
+### Week 10
+
+* Pocket Gems office visit
+* Group Projects
+
 ## FIELD TRIPS!
 
 *Important* - fill out this survey http://bit.ly/mbit-trips-fall14
