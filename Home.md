@@ -76,6 +76,9 @@ out how to make just about anything you want. Even if you don't decide to study 
 
 ### Week 13
 
+* Finish Group Projects!
+* [Demo Day, Saturday December 13th](https://www.eventbrite.com/e/mission-bit-fall-2014-demo-day-tickets-14706789403).
+
 ## FIELD TRIPS!
 
 *Important* - fill out this survey http://bit.ly/mbit-trips-fall14
