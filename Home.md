@@ -74,6 +74,8 @@ out how to make just about anything you want. Even if you don't decide to study 
 
 [About.me field trip]: http://us3.campaign-archive1.com/?u=dca59ff0c46a6c1be0d20cf89&id=6792561716&e=5a11713e62
 
+### Week 13
+
 ## FIELD TRIPS!
 
 *Important* - fill out this survey http://bit.ly/mbit-trips-fall14
