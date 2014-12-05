@@ -77,6 +77,7 @@ out how to make just about anything you want. Even if you don't decide to study 
 ### Week 13
 
 * Finish Group Projects!
+* Please fill this out: [end of semester survey](http://bit.ly/h214-hs-survey)
 * [Demo Day, Saturday December 13th](https://www.eventbrite.com/e/mission-bit-fall-2014-demo-day-tickets-14706789403).
 
 ## FIELD TRIPS!
