@@ -88,6 +88,7 @@ TBD
 * [CSS Cheatsheet](https://mozteach.makes.org/thimble/css-cheatsheet)
 * [Eloquent JavaScript](http://eloquentjavascript.net/)
 * Phaser: [website](http://phaser.io/), [documentation](http://docs.phaser.io/), [examples](http://examples.phaser.io/), [forum](http://html5gamedevs.com/forum/14-phaser/)
+* This page: http://bit.ly/mh-mb-s2k15
 
 ## If you get stuck
 
