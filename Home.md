@@ -1,4 +1,4 @@
-# Fall 2014 Intro Web Development - Mission High School - Tue/Thu
+# Spring 2015 Intro Web Development - Mission High School - Tue/Thu
 
 Programming is about taking an idea that you have in your head and explaining it in a way that computers can understand. Computers will do exactly what you tell them to do and you'll find that this means your instructions (or code) have to be very specific and detailed. Once you get the hang of it, you can figure
 out how to make just about anything you want. Even if you don't decide to study in computer science or become a career programmer, you're probably going to be able to use what you learn here. No matter what you study or where you work, computers are and will continue to be an integral part of nearly everything that we do today.
@@ -77,18 +77,10 @@ out how to make just about anything you want. Even if you don't decide to study 
 ### Week 13
 
 * Finish Group Projects!
-* Please fill this out: [end of semester survey](http://bit.ly/h214-hs-survey)
-* [Demo Day, Saturday December 13th](https://www.eventbrite.com/e/mission-bit-fall-2014-demo-day-tickets-14706789403).
 
 ## FIELD TRIPS!
 
-*Important* - fill out this survey http://bit.ly/mbit-trips-fall14
-
-* Tuesday Nov 11th 4:00pm-6pm - [Pinterest](https://www.pinterest.com/) - [572 7th St at Brannan St](https://goo.gl/maps/Kvt70)
-
-*Important* - Pocket Gems Visit survey http://bit.ly/gems-visit
-
-* Tuesday Nov 18th 4:30pm-6pm - [Pocket Gems](http://pocketgems.com/) - [220 Montgomery Street, Suite 750 at Bush St](https://goo.gl/maps/6Nwy0)
+TBD
 
 ## References
 
@@ -103,14 +95,14 @@ If at any point you get stuck, confused, or just want to know how to do somethin
 
 # Intro Survey
 
-* http://bit.ly/mbit-fall-2014-mhs-intro
+* http://bit.ly/mbit-spring-2k15-mh-intro
 
 # Instructor
 
 <dl>
-<dt>name</dt><dd>Bob Ippolito</dd>
-<dt>email</dt><dd><a href="mailto:bob@missionbit.com">bob@missionbit.com</a></dd>
-<dt>cell</dt><dd><a href="tel:+14156803741">415-680-3741</a></dd>
+<dt>name</dt><dd>Matthew Hooker</dd>
+<dt>email</dt><dd><a href="mailto:matthew@missionbit.com">matthew@missionbit.com</a></dd>
+<dt>cell</dt><dd><a href="tel:+14157949565">415-794-9565</a></dd>
 </dl>
 
 # Location
