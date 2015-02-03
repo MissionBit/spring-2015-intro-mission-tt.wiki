@@ -94,7 +94,7 @@ After you verify your email address there will be an option to
 Intro Survey
 ============
 
-Fill this survey out before you take a break: [http://bit.ly/plzsendcookies](http://bit.ly/plzsendcookies)
+Fill this survey out before you take a break: [http://bit.ly/mbit-spring-2k15-mh-intro](http://bit.ly/mbit-spring-2k15-mh-intro)
 
 Roll Call
 =========
