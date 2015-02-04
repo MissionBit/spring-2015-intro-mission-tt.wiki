@@ -67,8 +67,8 @@ on the text you want to change and press return to change it.
 Once you've finished your remix masterpiece, take a screenshot of the
 browser with `Cmd-Shift-4`, then press `Space`, and click on the browser
 window. This should put a screenshot on your desktop. Go to
-http://imgur.com/ ("imager") and upload the screenshot and come up
-to the board and write the URL down so we can all check it out!
+https://github.com/MissionBit/spring-2015-intro-mission-tt/issues/1 
+and drag the screenshot to the `comment` field.
 
 GitHub
 ======
