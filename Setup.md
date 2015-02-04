@@ -101,7 +101,7 @@ Roll Call
 * Get a sheet of paper and a sharpie or pen
 * Write your name on the sheet of paper!
 * Use Photo Booth on your laptop to take a picture of yourself with your name
-* Drag and drop your photo into a new comment on the Roll Call issue on Github.
+* Drag and drop your photo into a new comment on the [Roll Call issue on Github](https://github.com/MissionBit/spring-2015-intro-mission-tt/issues/2).
 
 Making a Repository
 ===================
