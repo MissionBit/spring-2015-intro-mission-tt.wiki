@@ -98,6 +98,10 @@ If at any point you get stuck, confused, or just want to know how to do somethin
 
 * http://bit.ly/mbit-spring-2k15-mh-intro
 
+# Attendance
+
+* https://docs.google.com/a/missionbit.com/forms/d/1Wkq8YCzXpJ10bS40MEzH9XKpUE6brTEwRr7dBdsiiuQ/viewform
+
 # Instructor
 
 <dl>
