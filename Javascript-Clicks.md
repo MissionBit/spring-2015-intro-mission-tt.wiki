@@ -79,7 +79,7 @@ Here's some other things you can do:
 
 ```css
 .rotated {
-    transform: rotate(360deg);
+    transform: rotate(180deg);
 }
 ```
 
