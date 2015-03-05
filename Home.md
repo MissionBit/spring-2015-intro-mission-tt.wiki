@@ -34,7 +34,6 @@ out how to make just about anything you want. Even if you don't decide to study 
 ### Week 5
 
 * [[Dice Game]]
-* [[Game Logic]]
 * [Khan Academy CS](https://www.khanacademy.org/computing/cs) - start with the intro track
 
 ### Week 6
