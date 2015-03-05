@@ -52,26 +52,19 @@ out how to make just about anything you want. Even if you don't decide to study 
 
 ### Week 9
 
-* Pinterest office visit
 * [Game Design](http://www.missionbit.com/intro-curriculum/subjects/game-design/) and planning
 
 ### Week 10
 
-* Pocket Gems office visit
 * Group Projects
 
 ### Week 11
 
-* Optional: Sign up for Monday Dec 1 [About.me field trip]
 * Group Projects
-* Thanksgiving Holiday
 
 ### Week 12
 
-* Optional: Monday Dec 1st - [About.me field trip], [2601 Mission Street, Suite 900, on the corner of 22nd street](https://goo.gl/maps/aTsLO)
 * Group Projects
-
-[About.me field trip]: http://us3.campaign-archive1.com/?u=dca59ff0c46a6c1be0d20cf89&id=6792561716&e=5a11713e62
 
 ### Week 13
 
