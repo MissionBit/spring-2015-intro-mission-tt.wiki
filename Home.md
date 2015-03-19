@@ -50,23 +50,31 @@ out how to make just about anything you want. Even if you don't decide to study 
 
 * [Game Design](http://www.missionbit.com/intro-curriculum/subjects/game-design/) and planning
 
-### Week 9
+### Week 9 (March 30)
 
 * NO CLASS: SPRING BREAK!
 
-### Week 10
+### Week 10 (April 6)
 
 * Group Projects
 
-### Week 11
+### Week 11 (April 13)
 
 * Group Projects
 
-### Week 12
+### Week 12 (April 20)
 
 * Group Projects
 
-### Week 13
+### Week 13 (April 27)
+
+* Group Projects
+
+### Week 14 (May 4)
+
+* Group Projects
+
+### Week 15 (May 11)
 
 * Finish Group Projects!
 
