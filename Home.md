@@ -38,21 +38,21 @@ out how to make just about anything you want. Even if you don't decide to study 
 
 ### Week 6
 
-* [Khan Academy CS](https://www.khanacademy.org/computing/cs) - Intro to JS and Advanced JS: Games & Visualizations tracks
-
-### Week 7
-
 * [[Phaser]] - We'll walk through a basic project with the Phaser game development library
 * [[Flappy]] - Start building our own Flappy Bird style game
 
-### Week 8
+### Week 7
 
 * [[Flappy]] - Finish building our own Flappy Bird style game
 * [Game Design](http://www.missionbit.com/intro-curriculum/subjects/game-design/)
 
-### Week 9
+### Week 8
 
 * [Game Design](http://www.missionbit.com/intro-curriculum/subjects/game-design/) and planning
+
+### Week 9
+
+* NO CLASS: SPRING BREAK!
 
 ### Week 10
 
