@@ -211,8 +211,8 @@ Finally we need to update the position when it moves off the screen, this should
     top.events.onOutOfBounds.add(function () {
         if (top.x < 0) {
             positionPipes(top, bottom);
-            top.x += newOffsetX - top.width;
-            bottom.x += newOffsetX - bottom.width;
+            top.x += newOffsetX - top.width / 2;
+            bottom.x += newOffsetX - bottom.width / 2;
         }
     });
 ```
