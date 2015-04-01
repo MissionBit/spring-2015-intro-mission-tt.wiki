@@ -176,7 +176,8 @@ You can make that even shorter by using a `for` loop. It will look like this:
 ```javascript
         var pipeSpacing = 400;
         var numPipes = 10;
-        for (var i = 0; i < numPipes; i += 1) {
+        var i;
+        for (i = 0; i < numPipes; i += 1) {
             makePipePair(this.obstacles, i * pipeSpacing);
         }
 ```
