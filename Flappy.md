@@ -57,13 +57,14 @@ We set up the capture of the spacebar in the `create` method like this:
 
 ```javascript
         // keep space from scrolling the page
+        this.spaceKey = game.input.keyboard.addKey(Phaser.Keyboard.SPACEBAR);
         game.input.keyboard.addKeyCapture([Phaser.Keyboard.SPACEBAR]);
 ```
 
 Then, in the `update` method, we check for the key press and change the bird's velocity:
 
 ```javascript
-        if (game.input.keyboard.justPressed(Phaser.Keyboard.SPACEBAR)) {
+        if (this.spaceKey.justDown) {
             this.sprite.body.velocity.y = -100;
         }
 ```
